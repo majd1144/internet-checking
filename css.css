@@ -1,0 +1,32 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Arial, sans-serif;
+}
+.title{
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+ul{
+    margin-left: 20px;
+    margin-bottom: 10px;
+}
+.button{
+    padding: 10px 20px;
+    border-radius: 30px;
+    outline: none;
+    border: none;
+    background-color: #666;
+    color: white;
+    cursor: pointer;
+}
+.hide{
+    display: none;
+}
